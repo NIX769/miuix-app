@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.nix7.miuixapp"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.nix7.miuixapp"
